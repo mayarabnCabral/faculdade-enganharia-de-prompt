@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empório das Gerais | Tradição em Família</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="container nav-container">
+            <div class="logo">Empório <span>Gerais</span></div>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#cadastro">Cadastre-se</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-overlay">
+                <div class="container">
+                    <h1>Sabor que conta história, <br>aconchego que vira lar.</h1>
+                    <p>O melhor da gastronomia mineira artesanal direto para sua mesa.</p>
+                    <a href="#cardapio" class="btn-primary">Explorar Sabores</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section container">
+            <div class="grid-2">
+                <div class="about-text">
+                    <span class="subtitle">Nossa Essência</span>
+                    <h2>Tradição que atravessa gerações</h2>
+                    <p>Fundado no coração de Minas, nosso empório nasceu do desejo de preservar as receitas de família. Cada queijo, café e doce de leite carrega o segredo de um preparo lento e afetuoso.</p>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Ambiente aconchegante">
+                </div>
+            </div>
+        </section>
+
+        <section id="cardapio" class="section bg-light">
+            <div class="container">
+                <h2 class="text-center">Seleção da Roça</h2>
+                <div class="menu-grid">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=400&q=80" alt="Pão de Queijo">
+                        <h3>Pão de Queijo Canastra</h3>
+                        <p>Receita original com queijo curado.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1589113103503-496a92876631?auto=format&fit=crop&w=400&q=80" alt="Queijo">
+                        <h3>Queijo do Serro</h3>
+                        <p>Maturação de 30 dias, sabor marcante.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=400&q=80" alt="Doce de Leite">
+                        <h3>Doce de Leite na Palha</h3>
+                        <p>Cremoso e com redução de açúcar.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=400&q=80" alt="Café">
+                        <h3>Café Sul de Minas</h3>
+                        <p>Grãos selecionados com notas de chocolate.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1590080873974-9a38ca490271?auto=format&fit=crop&w=400&q=80" alt="Geleia">
+                        <h3>Geleia de Jabuticaba</h3>
+                        <p>Frutas colhidas no pé, 100% natural.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cadastro" class="section bg-dark">
+            <div class="container narrow text-center">
+                <h2 class="text-white">Seja parte da família</h2>
+                <p class="text-white">Receba novidades e convites para nossas degustações mensais.</p>
+                <form id="registerForm" class="form-cadastro">
+                    <input type="text" id="name" placeholder="Nome completo" required>
+                    <input type="email" id="email" placeholder="Seu melhor e-mail" required>
+                    <button type="submit" class="btn-primary">Cadastrar Agora</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="contato" class="section container">
+            <h2 class="text-center">Visite nossa casa</h2>
+            <div class="contact-details text-center">
+                <p>📍 Mercado Central, Loja 42 - Belo Horizonte, MG</p>
+                <p>📞 (31) 98888-7777</p>
+                <p>✉️ contato@emporiogerais.com.br</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Empório Gerais. Feito com afeto mineiro.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
