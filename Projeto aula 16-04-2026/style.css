@@ -88,9 +88,16 @@ h1, h2, h3, .logo {
     padding: 15px;
     border-radius: 8px;
     transition: transform 0.3s;
+    background-color: #000000da;
+    color: white
 }
 .product-card:hover { transform: translateY(-5px); }
 .product-card img { width: 100%; border-radius: 4px; margin-bottom: 15px; }
+
+.center{
+    justify-content: baseline;
+}
+
 
 /* Form */
 .form-cadastro {
